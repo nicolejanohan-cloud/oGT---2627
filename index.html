@@ -1,0 +1,785 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;oGT 26.27 Dashboard&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Courier+Prime&amp;family=Fredoka:wght@400;600;700&amp;family=Lato:wght@300;400;700&amp;family=Montserrat:wght@400;600&amp;family=Playfair+Display:ital,wght@0,600;1,400&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://unpkg.com/lucide@latest"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.f-fredoka { font-family: 'Fredoka', sans-serif; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.f-lato { font-family: 'Lato', sans-serif; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.f-serif { font-family: 'Playfair Display', serif; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.f-montserrat { font-family: 'Montserrat', sans-serif; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.f-mono { font-family: 'Courier Prime', monospace; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar { width: 6px; height: 6px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-track { background: #fff5f6; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-thumb { background: #fbcfe8; border-radius: 9999px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.custom-style-target:focus { outline: 2px dashed #c27684; background-color: rgba(253,242,244,0.8); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="bg-[#FFF9FA] text-[#423335] f-lato min-h-screen pb-20 selection:bg-pink-100 selection:text-pink-900"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- TOP GLOW DECORATIONS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-b from-[#FFF0F2] to-transparent opacity-60 pointer-events-none -z-10"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- HEADER --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;header class="text-center mb-12 pb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1 id="main-title" class="f-fredoka text-4xl md:text-6xl text-transparent bg-clip-text bg-gradient-to-b from-[#e09fb0] to-[#c27684] inline-block font-bold pb-4 drop-shadow-sm custom-style-target cursor-pointer select-none" title="Double click to style me" ondblclick="openStyleToolbar(event, this)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>oGT 26.27 Dashboard</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p id="main-subtitle" class="text-sm md:text-base text-[#423335]/70 font-light tracking-wide custom-style-target cursor-pointer select-none mt-1" ondblclick="openStyleToolbar(event, this)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Centralized Tracker • AIESEC in PolyU</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- DASHBOARD CONTAINER --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid grid-cols-1 lg:grid-cols-4 gap-8 items-start"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- LEFT PANEL: CONTROLS &amp; TOGGLE CONFIGURATOR --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lg:col-span-1 space-y-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="openLeadModal(-1)" class="w-full py-3.5 bg-gradient-to-r from-[#e5aab9] to-[#c27684] text-white rounded-2xl f-fredoka font-semibold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i data-lucide="user-plus" class="w-5 h-5"&gt;&lt;/i&gt; Add New Lead</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- DROPDOWN OPTIONS MANAGER --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white border border-[#FCE7EC] rounded-3xl p-5 shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="f-fredoka text-base text-[#c27684] font-semibold mb-3 flex items-center gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="sliders" class="w-4 h-4"&gt;&lt;/i&gt; Manage Toggle Lists</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs text-[#423335]/60 mb-4"&gt;Select a category to add or modify dropdown options used across the system.&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="space-y-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="config-list-select" onchange="loadConfigListOptions()" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="majors"&gt;Majors&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="stages"&gt;Stages&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="motivations"&gt;Motivations&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="faculties"&gt;Faculties&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="jobFields"&gt;Job Fields (AIESEC)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="countries"&gt;Countries/Regions&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="members"&gt;Team Members&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="border border-[#FFF0F2] rounded-xl p-2 bg-[#FFF9FA]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div id="config-options-container" class="space-y-1.5 max-h-48 overflow-y-auto pr-1 text-xs"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="new-option-input" placeholder="Add new value..." class="w-full bg-white border border-[#FCE7EC] rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:border-[#c27684]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button onclick="addNewOptionItem()" class="px-3 bg-[#FCE7EC] text-[#c27684] rounded-xl hover:bg-[#e5aab9] hover:text-white transition-colors text-xs font-bold"&gt;+&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- RIGHT PANEL: LEADS DASHBOARD GRID --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="lg:col-span-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center justify-between mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h2 id="tracker-heading" class="f-fredoka text-xl md:text-2xl text-[#c27684] font-semibold custom-style-target select-none" ondblclick="openStyleToolbar(event, this)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Active Pipeline Tracking</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span id="lead-count-badge" class="px-3 py-1 bg-[#FDF2F4] text-[#c27684] rounded-full text-xs font-semibold border border-[#FCE7EC]"&gt;0 Leads Loaded&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- LEAD CARDS GRID --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="leads-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Cards populated by JS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- EMPTY STATE --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="empty-state" class="hidden bg-white border border-dashed border-[#FCE7EC] rounded-3xl p-12 text-center text-[#423335]/50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i data-lucide="folder-open" class="w-12 h-12 mx-auto mb-3 text-[#e5aab9]/60"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="f-fredoka text-base font-medium"&gt;No leads in pipeline yet&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs mt-1"&gt;Click "Add New Lead" to begin populating your oGT tracker dashboard.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- MAIN INTERACTIVE LEAD DETAILS EDIT/VIEW MODAL --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="lead-modal" class="fixed inset-0 bg-[#423335]/30 backdrop-blur-sm hidden z-40 items-center justify-center p-4 overflow-y-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-white rounded-[2rem] w-full max-w-3xl shadow-xl border border-[#FCE7EC] overflow-hidden my-8 scale-95 transition-transform" id="lead-modal-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="p-6 bg-[#FFF9FA] border-b border-[#FCE7EC] flex items-center justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="f-fredoka text-lg font-bold text-[#c27684]" id="modal-title-text"&gt;Lead Information File&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="closeLeadModal()" class="text-[#423335]/60 hover:text-[#c27684] transition-colors"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i data-lucide="x" class="w-5 h-5"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;form id="lead-form" onsubmit="saveLeadForm(event)" class="p-6 md:p-8 space-y-6 max-h-[75vh] overflow-y-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="hidden" id="edit-index" value="-1"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- SECTION 1: CORE BRIEF INFO --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="f-fredoka text-xs uppercase tracking-widest text-[#c27684]/80 font-bold mb-3 border-b border-[#FFF0F2] pb-1"&gt;Core Tracker Display Metadata&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 md:grid-cols-3 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Preferred Name / Short Display *&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="form-pref-name" required class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]" placeholder="e.g. Nicole"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Year of Study *&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;select id="form-year" required class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="Year 1"&gt;Year 1&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="Year 2"&gt;Year 2&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="Year 3"&gt;Year 3&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="Year 4"&gt;Year 4&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="Graduate"&gt;Graduate&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;option value="Post-Graduate"&gt;Post-Graduate&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Assigned Member *&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;select id="form-member" required class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="md:col-span-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Motivation *&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;select id="form-motivation" required class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="md:col-span-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Pipeline Stage *&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;select id="form-stage" required class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="md:col-span-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Calculated Urgency&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div id="form-urgency-badge" class="w-full bg-[#FDF2F4] border border-[#FCE7EC] text-[#c27684] rounded-xl px-3 py-2 text-sm font-semibold text-center select-none"&gt;Auto Calculated&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- SECTION 2: COMPREHENSIVE DOSSIER --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="f-fredoka text-xs uppercase tracking-widest text-[#c27684]/80 font-bold mb-3 border-b border-[#FFF0F2] pb-1"&gt;Detailed Contact &amp; Academic Profiles&lt;/h4&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Full Identity Name&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="form-full-name" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Phone Number&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="form-phone" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]" placeholder="+852 ..."&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Email Address&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="email" id="form-email" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;CV Document Hyperlink&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="url" id="form-cv-link" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]" placeholder="https://docs.google.com/..."&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Faculty Department&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;select id="form-faculty" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Academic Specific Major&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;select id="form-major" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- SECTION 3: EXCHANGE SPECIFICS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="f-fredoka text-xs uppercase tracking-widest text-[#c27684]/80 font-bold mb-3 border-b border-[#FFF0F2] pb-1"&gt;Exchange Intent &amp; Operations Data&lt;/h4&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 md:grid-cols-3 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Internship Duration&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="form-duration" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]" placeholder="e.g. 6-12 Weeks, 1 Year"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Job Field Domain&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;select id="form-jobfield" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Country / Region Target&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;select id="form-country" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Operational Tracking Status&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="form-status" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]" placeholder="e.g. Active Applicant"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;Next Follow-Up Status Milestone&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="form-followup" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]" placeholder="e.g. Send interview guide by Thursday"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mt-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-xs font-semibold text-[#423335]/80 mb-1"&gt;General Notes &amp; Custom Observations&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;textarea id="form-notes" rows="3" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#c27684]" placeholder="Write historical context or interview summaries here..."&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- SUBMIT ACTIONS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center justify-between pt-4 border-t border-[#FFF0F2]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button type="button" id="delete-lead-btn" onclick="deleteCurrentLead()" class="px-4 py-2 bg-red-50 text-red-600 font-semibold rounded-xl text-xs hover:bg-red-100 transition-colors hidden"&gt;Delete Lead Record&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center gap-2 ml-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button type="button" onclick="closeLeadModal()" class="px-4 py-2 bg-[#FFF0F2] text-[#423335]/80 font-semibold rounded-xl text-xs hover:bg-[#FCE7EC]"&gt;Cancel&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button type="submit" class="px-5 py-2.5 bg-[#c27684] text-white f-fredoka font-semibold rounded-xl text-xs shadow-sm hover:bg-[#e5aab9]"&gt;Save Lead Data&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- DOUBLE-CLICK FLOATING STYLE CONTROLLER TOOLBAR --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="style-toolbar" class="fixed hidden z-50 bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-[#FCE7EC] p-3 flex-col gap-2.5 min-w-[260px] max-w-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex items-center justify-between border-b border-[#FFF0F2] pb-1.5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-[10px] font-bold uppercase tracking-widest text-[#c27684]"&gt;Typography Editor&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="closeStyleToolbar()" class="text-[#423335]/40 hover:text-[#423335]"&gt;&lt;i data-lucide="x" class="w-3.5 h-3.5"&gt;&lt;/i&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Text content input --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="block text-[10px] text-[#423335]/60 mb-0.5"&gt;Edit Wording&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input type="text" id="toolbar-text-content" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-lg px-2 py-1 text-xs focus:outline-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid grid-cols-2 gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="block text-[10px] text-[#423335]/60 mb-0.5"&gt;Active Font Family&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;select id="toolbar-font" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-lg px-2 py-1 text-xs focus:outline-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="f-fredoka"&gt;Fredoka (Bootzy)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="f-lato"&gt;Lato Standard&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="f-serif"&gt;Elegant Serif&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="f-montserrat"&gt;Modern Sans&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="f-mono"&gt;Retro Typewriter&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="block text-[10px] text-[#423335]/60 mb-0.5"&gt;Text Size Class&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;select id="toolbar-size" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-lg px-2 py-1 text-xs focus:outline-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="text-xs"&gt;Extra Small&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="text-sm"&gt;Small&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="text-base"&gt;Standard Base&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="text-lg"&gt;Large&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="text-xl"&gt;Heading XL&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="text-2xl"&gt;Heading 2XL&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="text-3xl"&gt;Heading 3XL&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="text-4xl"&gt;Heading 4XL&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="text-6xl"&gt;Giant 6XL&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid grid-cols-2 gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="block text-[10px] text-[#423335]/60 mb-0.5"&gt;Text Hex Color&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex gap-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="color" id="toolbar-color-picker" class="w-6 h-6 border-0 p-0 bg-transparent rounded cursor-pointer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="toolbar-color-text" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-lg px-1.5 py-0.5 text-xs focus:outline-none text-center" placeholder="#000000"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="block text-[10px] text-[#423335]/60 mb-0.5"&gt;Font Weights&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;select id="toolbar-weight" class="w-full bg-[#FFF9FA] border border-[#FCE7EC] rounded-lg px-2 py-1 text-xs focus:outline-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="font-light"&gt;Light&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="font-normal"&gt;Normal&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="font-semibold"&gt;Semi Bold&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="font-bold"&gt;Ultra Bold&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="applyStyleToolbarChanges()" class="w-full py-1.5 bg-[#c27684] text-white rounded-xl text-xs font-semibold shadow-sm hover:bg-[#e5aab9] mt-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Apply Styles</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- JS BACKEND CORE ENGINE --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Default seed setup values for list toggles</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const defaultLists = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>majors: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"Accounting and Finance", "Applied Mathematics and Finance Analytics", "Applied Social Sciences",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"Architectural Studies", "Aviation Engineering", "Biomedical Engineering",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"Biotechnology and Chemical Technology", "Building Engineering and Management", "Building Sciences and Engineering",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"Business Administration", "Chinese History and Culture", "Civil Engineering",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"Computer and Mathematical Sciences", "Computing and AI", "Construction and Environment",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"Data Science and Artificial Intelligence", "Design", "Electrical Engineering",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"Engineering", "English and Applied Linguistics", "Environmental Engineering and Sustainable Development",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"Fashion", "Food Science and Nutrition", "Global Business and Logistics, Aviation, Maritime, and Supply Chain Management",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"Hotel and Tourism Management", "Humanities", "Information and Artificial Intelligence Engineering",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"Intelligent Supply Chain and Engineering Management", "Interdisciplinary Studies", "Language Science and Technology"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>stages: ["Reached", "CC Booked", "CC Completed", "OPP Shortlisting", "APL Submitted", "Interview Prep", "Approved"],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>motivations: ["Career Growth", "WIE", "Personal"],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>faculties: ["Faculty of Business", "Faculty of Construction and Environment", "Faculty of Engineering", "Faculty of Health and Social Sciences", "Faculty of Humanities", "School of Design", "School of Hotel and Tourism Management"],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>jobFields: ["Business Administration", "Marketing", "Information Technology", "Engineering", "Finance", "Education"],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>countries: ["Mainland China", "Taiwan", "Singapore", "Japan", "South Korea", "Germany", "United Kingdom", "Australia"],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>members: ["Giselle", "Nicole", "Chloe", "Lucas", "Tiffany", "Marcus", "Ethan", "Sophia"]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Lead object seeds data structure</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const defaultLeads = [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>prefName: "Faith Nicole Adona Janohan (Nicole)",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>yearOfStudy: "Year 2",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>major: "English and Applied Linguistics",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>motivation: "WIE",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>stage: "OPP Shortlisting",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>member: "Giselle",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>fullName: "Faith Nicole Adona Janohan",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>phone: "+852 1234 5678",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>email: "nicole.j@aiesec.net",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>status: "Active Lead",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>followup: "Send customized opportunity list by tomorrow evening",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>cvLink: "https://docs.google.com/document/",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>faculty: "Faculty of Humanities",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>duration: "8 Weeks",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>jobField: "Marketing",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>country: "Singapore",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>notes: "Highly proactive candidate aiming for international trade visibility."</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>let toggleLists = JSON.parse(localStorage.getItem('ogt_toggle_lists')) || defaultLists;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let pipelineLeads = JSON.parse(localStorage.getItem('ogt_pipeline_leads')) || defaultLeads;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let textStyleMemory = JSON.parse(localStorage.getItem('ogt_style_memory')) || {};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>let currentTargetElement = null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Start Dashboard Setup</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.addEventListener('DOMContentLoaded', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>lucide.createIcons();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>loadConfigListOptions();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>rebuildAllDropdownSelects();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderLeadsPipeline();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>applySavedStylesOnLoad();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Auto update calculated fields on modal changes</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('form-year').addEventListener('change', autoEvaluateUrgencyField);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('form-motivation').addEventListener('change', autoEvaluateUrgencyField);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Toggle list configurator options rendering</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function loadConfigListOptions() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const listKey = document.getElementById('config-list-select').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const container = document.getElementById('config-options-container');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>container.innerHTML = '';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>toggleLists[listKey].forEach((option, idx) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const itemDiv = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>itemDiv.className = "flex items-center justify-between bg-white border border-[#FFF0F2] px-2.5 py-1 rounded-lg shadow-2xs group";</p>
+<p class="p1"><span class="Apple-converted-space">                </span>itemDiv.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="truncate pr-2 text-[#423335] font-medium"&gt;${option}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="removeOptionItem('${listKey}', ${idx})" class="text-[#423335]/30 hover:text-red-500 transition-colors opacity-0 group-hover:opacity-100 p-0.5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="trash-2" class="w-3.5 h-3.5"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>container.appendChild(itemDiv);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>lucide.createIcons();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function addNewOptionItem() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const listKey = document.getElementById('config-list-select').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const input = document.getElementById('new-option-input');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const value = input.value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!value) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>toggleLists[listKey].push(value);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>localStorage.setItem('ogt_toggle_lists', JSON.stringify(toggleLists));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>input.value = '';</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>loadConfigListOptions();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>rebuildAllDropdownSelects();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function removeOptionItem(listKey, index) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>toggleLists[listKey].splice(index, 1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>localStorage.setItem('ogt_toggle_lists', JSON.stringify(toggleLists));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>loadConfigListOptions();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>rebuildAllDropdownSelects();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function rebuildAllDropdownSelects() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>populateSelectOptions('form-member', toggleLists.members);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>populateSelectOptions('form-motivation', toggleLists.motivations);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>populateSelectOptions('form-stage', toggleLists.stages);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>populateSelectOptions('form-faculty', toggleLists.faculties);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>populateSelectOptions('form-major', toggleLists.majors);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>populateSelectOptions('form-jobfield', toggleLists.jobFields);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>populateSelectOptions('form-country', toggleLists.countries);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function populateSelectOptions(elemId, dataArray) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const select = document.getElementById(elemId);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const savedValue = select.value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>select.innerHTML = `&lt;option value=""&gt;-- Choose Option --&lt;/option&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>dataArray.forEach(val =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const opt = document.createElement('option');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>opt.value = val;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>opt.textContent = val;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>select.appendChild(opt);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (savedValue) select.value = savedValue;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Automatic urgency calculation matrix logic</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function calculateLeadUrgency(year, motivation) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Cold conditions</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (year === "Year 1" &amp;&amp; motivation !== "WIE") {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return { label: "Cold", colorClass: "border-blue-500", bgText: "text-blue-600 bg-blue-50" };</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Hot conditions</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (year === "Year 3" || year === "Year 4" || year === "Graduate" || year === "Post-Graduate") {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return { label: "Hot", colorClass: "border-red-500", bgText: "text-red-600 bg-red-50" };</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// All general other exploration leads map to Warm</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return { label: "Warm", colorClass: "border-orange-400", bgText: "text-orange-600 bg-orange-50" };</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function autoEvaluateUrgencyField() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const year = document.getElementById('form-year').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const motivation = document.getElementById('form-motivation').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const urgencyObj = calculateLeadUrgency(year, motivation);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const badge = document.getElementById('form-urgency-badge');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>badge.textContent = urgencyObj.label;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>badge.className = `w-full border rounded-xl px-3 py-2 text-sm font-semibold text-center ${urgencyObj.bgText}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Pipeline leads visualization logic engine</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderLeadsPipeline() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const container = document.getElementById('leads-grid');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const emptyState = document.getElementById('empty-state');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>container.innerHTML = '';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('lead-count-badge').textContent = `${pipelineLeads.length} Lead${pipelineLeads.length === 1 ? '' : 's'} Loaded`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (pipelineLeads.length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>emptyState.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>emptyState.classList.add('hidden');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>pipelineLeads.forEach((lead, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const urgency = calculateLeadUrgency(lead.yearOfStudy, lead.motivation);</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>const card = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>card.className = `bg-white border-l-4 ${urgency.colorClass} border-y border-r border-[#FCE7EC] rounded-2xl p-5 shadow-xs hover:shadow-md transition-all duration-200 cursor-pointer relative group`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>card.setAttribute('onclick', `openLeadModal(${index})`);</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>card.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col h-full justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex items-start justify-between gap-2 mb-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h3 class="f-fredoka font-semibold text-base text-[#423335] leading-snug group-hover:text-[#c27684] transition-colors"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>${lead.prefName} - &lt;span class="text-sm font-normal text-[#423335]/70"&gt;${lead.yearOfStudy}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider shrink-0 ${urgency.bgText}"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>${urgency.label}</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                            </span></p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="grid grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-[#423335]/80 my-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="truncate"&gt;&lt;span class="text-[#423335]/40 block text-[9px] uppercase font-bold tracking-wider"&gt;Major&lt;/span&gt; ${lead.major || 'Not Specified'}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="truncate"&gt;&lt;span class="text-[#423335]/40 block text-[9px] uppercase font-bold tracking-wider"&gt;Motivation&lt;/span&gt; ${lead.motivation || 'Not Specified'}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="truncate mt-1"&gt;&lt;span class="text-[#423335]/40 block text-[9px] uppercase font-bold tracking-wider"&gt;Pipeline Stage&lt;/span&gt; ${lead.stage || 'Not Specified'}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="border-t border-[#FFF0F2] pt-2 mt-2 flex items-center justify-between text-xs text-[#423335]/60 font-medium"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="flex items-center gap-1"&gt;&lt;i data-lucide="user" class="w-3.5 h-3.5 text-[#e5aab9]"&gt;&lt;/i&gt; ${lead.member || 'Unassigned'}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-[10px] text-[#c27684] opacity-0 group-hover:opacity-100 transition-opacity font-bold flex items-center gap-0.5"&gt;Details &lt;i data-lucide="chevron-right" class="w-3 h-3"&gt;&lt;/i&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>container.appendChild(card);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>lucide.createIcons();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Lead Modal view/edit management controllers</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function openLeadModal(index) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const form = document.getElementById('lead-form');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>form.reset();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('edit-index').value = index;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const delBtn = document.getElementById('delete-lead-btn');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (index === -1) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('modal-title-text').textContent = "Create New Tracker Lead";</p>
+<p class="p1"><span class="Apple-converted-space">                </span>delBtn.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>autoEvaluateUrgencyField();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('modal-title-text').textContent = "Update Lead Profile Dossier";</p>
+<p class="p1"><span class="Apple-converted-space">                </span>delBtn.classList.remove('hidden');</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>const data = pipelineLeads[index];</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-pref-name').value = data.prefName || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-year').value = data.yearOfStudy || 'Year 1';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-member').value = data.member || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-motivation').value = data.motivation || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-stage').value = data.stage || '';</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-full-name').value = data.fullName || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-phone').value = data.phone || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-email').value = data.email || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-cv-link').value = data.cvLink || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-faculty').value = data.faculty || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-major').value = data.major || '';</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-duration').value = data.duration || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-jobfield').value = data.jobField || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-country').value = data.country || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-status').value = data.status || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-followup').value = data.followup || '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('form-notes').value = data.notes || '';</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>autoEvaluateUrgencyField();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const modal = document.getElementById('lead-modal');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const box = document.getElementById('lead-modal-box');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.classList.add('flex');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; box.classList.remove('scale-95'), 10);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function closeLeadModal() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const modal = document.getElementById('lead-modal');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const box = document.getElementById('lead-modal-box');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box.classList.add('scale-95');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>modal.classList.remove('flex');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>modal.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}, 150);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function saveLeadForm(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const index = parseInt(document.getElementById('edit-index').value);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const payload = {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>prefName: document.getElementById('form-pref-name').value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>yearOfStudy: document.getElementById('form-year').value,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>member: document.getElementById('form-member').value,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>motivation: document.getElementById('form-motivation').value,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>stage: document.getElementById('form-stage').value,</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>fullName: document.getElementById('form-full-name').value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>phone: document.getElementById('form-phone').value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>email: document.getElementById('form-email').value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>cvLink: document.getElementById('form-cv-link').value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>faculty: document.getElementById('form-faculty').value,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>major: document.getElementById('form-major').value,</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>duration: document.getElementById('form-duration').value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>jobField: document.getElementById('form-jobfield').value,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>country: document.getElementById('form-country').value,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>status: document.getElementById('form-status').value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>followup: document.getElementById('form-followup').value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>notes: document.getElementById('form-notes').value.trim()</p>
+<p class="p1"><span class="Apple-converted-space">            </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (index === -1) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>pipelineLeads.push(payload);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>pipelineLeads[index] = payload;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>localStorage.setItem('ogt_pipeline_leads', JSON.stringify(pipelineLeads));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderLeadsPipeline();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>closeLeadModal();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function deleteCurrentLead() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const index = parseInt(document.getElementById('edit-index').value);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (index &gt; -1 &amp;&amp; confirm("Are you certain you want to delete this lead record entry?")) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>pipelineLeads.splice(index, 1);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>localStorage.setItem('ogt_pipeline_leads', JSON.stringify(pipelineLeads));</p>
+<p class="p1"><span class="Apple-converted-space">                </span>renderLeadsPipeline();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>closeLeadModal();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// ----------------------------------------------------------------------</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// DOUBLE CLICK ADVANCED STYLE AND GRAPHICS TOOLBAR ENGINE</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// ----------------------------------------------------------------------</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function openStyleToolbar(event, element) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>event.stopPropagation();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentTargetElement = element;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const toolbar = document.getElementById('style-toolbar');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Populate parameters inputs based on active config metrics</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('toolbar-text-content').value = element.textContent.trim();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Map fonts families selectors</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const classes = element.className;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let detectedFont = "f-fredoka";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>["f-fredoka", "f-lato", "f-serif", "f-montserrat", "f-mono"].forEach(f =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (classes.includes(f)) detectedFont = f;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('toolbar-font').value = detectedFont;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Map standard layout scaling size attributes</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let detectedSize = "text-base";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>["text-xs", "text-sm", "text-base", "text-lg", "text-xl", "text-2xl", "text-3xl", "text-4xl", "text-6xl"].forEach(s =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (classes.includes(s)) detectedSize = s;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('toolbar-size').value = detectedSize;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Map tracking weights attributes</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let detectedWeight = "font-normal";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>["font-light", "font-normal", "font-semibold", "font-bold"].forEach(w =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (classes.includes(w)) detectedWeight = w;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('toolbar-weight').value = detectedWeight;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Color reading conversion</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let activeColor = window.getComputedStyle(element).color;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let hexColor = rgbToHex(activeColor) || "#c27684";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('toolbar-color-picker').value = hexColor;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('toolbar-color-text').value = hexColor;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Event listener for color changes syncing</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('toolbar-color-picker').oninput = (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('toolbar-color-text').value = e.target.value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Positioning engine geometry placement calculations<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>toolbar.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>toolbar.classList.add('flex');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const rect = element.getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let topPos = rect.bottom + window.scrollY + 8;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let leftPos = rect.left + window.scrollX;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Screen limits bounds check checks logic</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (leftPos + 280 &gt; window.innerWidth) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>leftPos = window.innerWidth - 300;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>toolbar.style.top = `${topPos}px`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>toolbar.style.left = `${leftPos}px`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function closeStyleToolbar() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('style-toolbar').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentTargetElement = null;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function applyStyleToolbarChanges() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!currentTargetElement) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const textVal = document.getElementById('toolbar-text-content').value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const fontVal = document.getElementById('toolbar-font').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const sizeVal = document.getElementById('toolbar-size').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const weightVal = document.getElementById('toolbar-weight').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const colorVal = document.getElementById('toolbar-color-text').value.trim();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (textVal) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Keep gradient text configuration structural requirements intact if editing the title heading</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (currentTargetElement.id === 'main-title') {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>currentTargetElement.textContent = textVal;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>currentTargetElement.textContent = textVal;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Remove legacy class properties safely</p>
+<p class="p1"><span class="Apple-converted-space">            </span>["f-fredoka", "f-lato", "f-serif", "f-montserrat", "f-mono",</p>
+<p class="p1"><span class="Apple-converted-space">             </span>"text-xs", "text-sm", "text-base", "text-lg", "text-xl", "text-2xl", "text-3xl", "text-4xl", "text-6xl",</p>
+<p class="p1"><span class="Apple-converted-space">             </span>"font-light", "font-normal", "font-semibold", "font-bold"].forEach(cls =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>currentTargetElement.classList.remove(cls);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Re-apply fresh variables mapping</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentTargetElement.classList.add(fontVal, sizeVal, weightVal);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (currentTargetElement.id === 'main-title') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// If applying custom colors directly on Title, clear background gradient configuration metrics to show solid choice color mapping</p>
+<p class="p1"><span class="Apple-converted-space">                </span>currentTargetElement.style.color = colorVal;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>currentTargetElement.style.backgroundImage = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>currentTargetElement.style.webkitTextFillColor = 'initial';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>currentTargetElement.style.color = colorVal;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Save settings configuration schema maps into persistent memory records state indexes</p>
+<p class="p1"><span class="Apple-converted-space">            </span>textStyleMemory[currentTargetElement.id] = {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>text: textVal,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>font: fontVal,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>size: sizeVal,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>weight: weightVal,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>color: colorVal,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>isTitle: currentTargetElement.id === 'main-title'</p>
+<p class="p1"><span class="Apple-converted-space">            </span>};</p>
+<p class="p1"><span class="Apple-converted-space">            </span>localStorage.setItem('ogt_style_memory', JSON.stringify(textStyleMemory));</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>closeStyleToolbar();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function applySavedStylesOnLoad() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Object.keys(textStyleMemory).forEach(id =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const node = document.getElementById(id);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (node) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const style = textStyleMemory[id];</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>node.textContent = style.text;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>["f-fredoka", "f-lato", "f-serif", "f-montserrat", "f-mono",</p>
+<p class="p1"><span class="Apple-converted-space">                     </span>"text-xs", "text-sm", "text-base", "text-lg", "text-xl", "text-2xl", "text-3xl", "text-4xl", "text-6xl",</p>
+<p class="p1"><span class="Apple-converted-space">                     </span>"font-light", "font-normal", "font-semibold", "font-bold"].forEach(cls =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>node.classList.remove(cls);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>});</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>node.classList.add(style.font, style.size, style.weight);</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (style.isTitle) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>node.style.color = style.color;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>node.style.backgroundImage = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>node.style.webkitTextFillColor = 'initial';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>node.style.color = style.color;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Color helper tools metrics translation utility</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function rgbToHex(rgb) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (/^calc/.test(rgb)) return null;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const match = rgb.match(/^rgba?\((\d+),\s*(\d+),\s*(\d+)/);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!match) return null;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return "#" + [match[1], match[2], match[3]].map(x =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const hex = parseInt(x).toString(16);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return hex.length === 1 ? "0" + hex : hex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}).join("");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
